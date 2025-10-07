@@ -1,0 +1,34 @@
+// // testApi.js
+// const fetch = require("node-fetch");
+// const BASE_URL = "https://cis.kku.ac.th/api/classroom";
+// const API_KEY = "?0?0?";
+
+// async function testLogin() {
+//   const res = await fetch(`${BASE_URL}/signin`, {
+//     method: "POST",
+//     headers: {
+//       "Content-Type": "application/json",
+//       "x-api-key": API_KEY,
+//     },
+//     body: JSON.stringify({ email: "mail@kkumail.com", password: "pass" }),
+//   });
+
+//   const text = await res.text();
+//   let data;
+//   try {
+//     data = JSON.parse(text);
+//   } catch {
+//     console.log("Response is not JSON:", text);
+//     return;
+//   }
+
+//   if (!res.ok) {
+//     console.log("Error response:", data);
+//     return;
+//   }
+
+//   console.log("Login success:", data);
+// }
+
+// // เรียกฟังก์ชัน
+// testLogin();
